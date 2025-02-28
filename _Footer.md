@@ -1,0 +1,1 @@
+&copy; 2025 Mountain Community All rights reversed.
