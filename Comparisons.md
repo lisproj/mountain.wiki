@@ -3,7 +3,11 @@
 > 嶽与其它功能相近的应用有何区别？
 
 <details>
-  <summary>English</summary>
+  <summary>
+
+  # English
+
+  </summary>
 
   ## Universal Android Debloater
 
@@ -11,7 +15,11 @@
 </details>
 
 <details>
-  <summary>简体中文</summary>
+  <summary>
+
+  # 简体中文
+
+  </summary>
 
   ## Universal Android Debloater
 
@@ -37,6 +45,10 @@
   - 可将一系列能快速且安全的卸载或禁用及冻结的应用打包为 **规则** 使得同系统版本或设备型号皆能够轻松精简其中的冗余应用，同时支持 **分组** 功能以直接删除同系列作用的应用。
 
   > 注：嶽现主要获取 `UAD-ng` 中的包名分析集。
+
+  ## 雹或小黑屋等
+
+  
 </details>
 
 </details>
