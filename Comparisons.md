@@ -3,52 +3,51 @@
 > 嶽与其它功能相近的应用有何区别？
 
 <details>
-  <summary>
+<summary>
 
-  # English
+# English
 
-  </summary>
+</summary>
 
-  ## Universal Android Debloater
+## Universal Android Debloater
 
-  TODO
+TODO
 </details>
 
 <details>
-  <summary>
+<summary>
 
-  # 简体中文
+# 简体中文
 
-  </summary>
+</summary>
 
-  ## Universal Android Debloater
+## Universal Android Debloater
 
-  嶽（Mountain）与 Universal Android Debloater（以下简称 **UAD**）的部分设计理念相近，并且嶽中所集成的多数包名注解均源自 UAD。
+嶽（Mountain）与 Universal Android Debloater（以下简称 **UAD**）的部分设计理念相近，并且嶽中所集成的多数包名注解均源自 UAD。
 
-  但 UAD 亦有不足之处：
+但 UAD 亦有不足之处：
 
-  - 仅在桌面端可用；
-  - ADB 仅可通过系统环境变量进行设定；
-  - 预设即为 `卸载（Uninstall）` 或 `重装（Restore）` ；
-  - 无 `i18n` 国际化，致使非英语母语者参照不便；
-  - 应用仓库几乎不再更新 _（现有另起社区分支 **UAD-ng** ）_ 。
+- 仅在桌面端可用；
+- ADB 仅可通过系统环境变量进行设定；
+- 预设即为 `卸载（Uninstall）` 或 `重装（Restore）` ；
+- 无 `i18n` 国际化，致使非英语母语者参照不便；
+- 应用仓库几乎不再更新 _（现有另起社区分支 **UAD-ng** ）_ 。
 
-  嶽解决了一些问题：
+嶽解决了一些问题：
 
-  - 提供 Android 安装包，意味着若系统版本为 Android 11 及以上则可通过 Shizuku 与无线调试完成自举而无需电脑操作，此外直接在 Android 中运行还可让嶽获得更多应用信息 _（不仅限包名）_ ；
-  - 可自行在设置中指定 ADB 路径或直接使用嶽内置的 ADB _（同样可调用环境变量中的 ADB）_ ；
-  - 可用更多命令，除卸载与重装外另有 `禁用（Disable）` 与 `解禁（Enable）` 及 `冻结（Suspend）` 与 `解冻（Unsuspend）` ；
-  - 支持多语言翻译，含英文与简体中文。
+- 提供 Android 安装包，意味着若系统版本为 Android 11 及以上则可通过 Shizuku 与无线调试完成自举而无需电脑操作，此外直接在 Android 中运行还可让嶽获得更多应用信息 _（不仅限包名）_ ；
+- 可自行在设置中指定 ADB 路径或直接使用嶽内置的 ADB _（同样可调用环境变量中的 ADB）_ ；
+- 可用更多命令，除卸载与重装外另有 `禁用（Disable）` 与 `解禁（Enable）` 及 `冻结（Suspend）` 与 `解冻（Unsuspend）` ；
+- 支持多语言翻译，含英文与简体中文。
 
-  此外嶽还提供了一些功能，如：
+此外嶽还提供了一些功能，如：
 
-  - 可将一系列能快速且安全的卸载或禁用及冻结的应用打包为 **规则** 使得同系统版本或设备型号皆能够轻松精简其中的冗余应用，同时支持 **分组** 功能以直接删除同系列作用的应用。
+- 可将一系列能快速且安全的卸载或禁用及冻结的应用打包为 **规则** 使得同系统版本或设备型号皆能够轻松精简其中的冗余应用，同时支持 **分组** 功能以直接删除同系列作用的应用。
 
-  > 注：嶽现主要获取 `UAD-ng` 中的包名分析集。
+> 注：嶽现主要获取 `UAD-ng` 中的包名分析集。
 
-  ## 雹或小黑屋等
+## 雹或小黑屋等
 
-  
-</details>
+与此类应用不同之处是注重提供对于系统内置应用的禁用指导（如是否建议禁用、禁用后果）以及其用途的注释，若您愿意也可据嶽的注释用此类应用冻结或卸载它们。
 
 </details>
